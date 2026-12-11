@@ -1,0 +1,7 @@
+﻿k,min_observed_count,min_observed_support,min_example,max_itemset_count,max_itemset_support,itemset_example,max_rule_count_c03,max_rule_support_c03,rule_example
+1,4,0.000412796697626419,His Dark Materials,2477,0.25562435500515995,Sex Education,0,,
+2,1,0.00010319917440660474,Emily in Paris + Inside Job,728,0.07512899896800826,Ozark + Sex Education,728,0.07512899896800826,Ozark -> Sex Education
+3,1,0.00010319917440660474,12 Monkeys + Arrow + Inhumans,224,0.023116615067079464,Mr. Robot + Ozark + Sex Education,224,0.023116615067079464,Ozark + Sex Education -> Mr. Robot
+4,1,0.00010319917440660474,12 Monkeys + Arrow + Atypical + Dr. House,76,0.00784313725490196,Atypical + Mr. Robot + Ozark + Sex Education,76,0.00784313725490196,Atypical + Mr. Robot -> Ozark + Sex Education
+5,1,0.00010319917440660474,12 Monkeys + Arrow + Atypical + Berlin Station + Big Little Lies,35,0.003611971104231166,Atypical + Mr. Robot + Ozark + Sex Education + The Blacklist,35,0.003611971104231166,Mr. Robot + Sex Education + The Blacklist -> Atypical + Ozark
+6,1,0.00010319917440660474,12 Monkeys + Arrow + Atypical + Berlin Station + Big Little Lies + Cobra Kai,14,0.0014447884416924665,Atypical + Cobra Kai + Mr. Robot + Ozark + Sex Education + The Blacklist,14,0.0014447884416924665,Atypical + Cobra Kai + Ozark + Sex Education -> Mr. Robot + The Blacklist

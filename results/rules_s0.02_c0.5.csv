@@ -1,0 +1,2 @@
+﻿antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski,length,rule
+Atypical + Ozark,Sex Education,0.04375644994840041,0.25562435500515995,0.02239422084623323,0.5117924528301887,2.002127116642926,1.0,0.01120900655085781,1.5247114660763874,0.5234348656850625,0.080849478390462,0.34413820434278786,0.2996992138999551,3,Atypical + Ozark -> Sex Education

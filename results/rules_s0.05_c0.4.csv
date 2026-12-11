@@ -1,0 +1,2 @@
+﻿antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski,length,rule
+Atypical,Sex Education,0.13993808049535603,0.25562435500515995,0.056140350877192984,0.4011799410029499,1.569412042114891,1.0,0.020368769309907442,1.243070658390398,0.4218518400880871,0.16539981757373065,0.195540500252126,0.3104002248414023,2,Atypical -> Sex Education

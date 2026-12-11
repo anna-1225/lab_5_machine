@@ -1,0 +1,57 @@
+{
+  "source": "https://www.kaggle.com/datasets/cyberphile/ott-tvshows",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/cyberphile/ott-tvshows",
+  "versions": {
+    "Python": "3.12.6",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "mlxtend": "0.25.0",
+    "networkx": "3.7"
+  },
+  "overview": {
+    "raw_rows": 9690,
+    "raw_columns": 32,
+    "transactions": 9690,
+    "unique_items": 156,
+    "empty_rows_removed": 0,
+    "duplicates_within_rows_removed": 35,
+    "repeated_baskets_retained": 2790,
+    "missing_cells": 267308,
+    "mean_length": 4.410423116615067,
+    "median_length": 3.0,
+    "max_length": 32,
+    "min_length": 1,
+    "density": 0.028271943055224787,
+    "sha256": "f71d01fa8d655ecaa31cfa06459b485242c7fe503ee22b20a08a2da98b20beac"
+  },
+  "baseline_itemsets": 125,
+  "baseline_rules": 39,
+  "baseline_lengths": {
+    "1": 59,
+    "2": 64,
+    "3": 2
+  },
+  "graph": {
+    "nodes": 15,
+    "edges": 15,
+    "weak_components": 1,
+    "in_degree": {
+      "Ozark": 9,
+      "Sex Education": 5,
+      "Mr. Robot": 1,
+      "Atypical + Ozark": 0,
+      "Atypical + Sex Education": 0,
+      "Berlin Station": 0,
+      "Cobra Kai": 0,
+      "Demon Slayer": 0,
+      "Dr. House": 0,
+      "Family Guy": 0,
+      "Jack Ryan": 0,
+      "Mr. Robot + Ozark": 0,
+      "Mr. Robot + Sex Education": 0,
+      "One Piece": 0,
+      "Ozark + Sex Education": 0
+    }
+  }
+}
